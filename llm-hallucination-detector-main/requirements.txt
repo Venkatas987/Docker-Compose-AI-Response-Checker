@@ -1,0 +1,21 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+faiss-cpu==1.8.0
+fastapi==0.111.0
+uvicorn
+gradio==4.36.0
+sentence-transformers==3.0.0
+transformers==4.41.0
+torch==2.3.0
+datasets==2.19.0
+numpy
+pandas
+scikit-learn==1.5.0
+scipy
+tqdm
+pydantic==2.7.0
+pydantic-settings
+python-dotenv
+pytest==8.2.0
+httpx
+rouge-score
+nltk
